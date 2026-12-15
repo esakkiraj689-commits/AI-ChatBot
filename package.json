@@ -1,0 +1,25 @@
+{
+  "name": "esakki-ai",
+  "version": "1.0.0",
+  "description": "ESAKKI AI - Full-stack AI Chatbot inspired by ChatGPT with OpenAI Responses API, Tamil/English/Tanglish support, and LocalStorage history.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "ai-chatbot",
+    "openai",
+    "responses-api",
+    "expressjs",
+    "chatgpt-clone",
+    "tamil-ai"
+  ],
+  "author": "ESAKKI AI",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.89.0"
+  }
+}
