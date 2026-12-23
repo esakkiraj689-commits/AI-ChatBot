@@ -1,21 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ESAKKI AI — Intelligent Multilingual Chatbot</title>
-  <meta
-    name="description"
-    content="ESAKKI AI is a ChatGPT-inspired AI assistant powered by the OpenAI Responses API with English, Tamil, and Tanglish support."
-  />
+  <title>ESAKKI AI — Intelligent Multilingual Chatbo</title>
+  <meta name="description"
+    content="ESAKKI AI is a ChatGPT-inspired AI assistant powered by the OpenAI Responses API with English, Tamil, and Tanglish support." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <div class="app-shell">
     <!-- Mobile Sidebar Backdrop -->
@@ -28,10 +27,7 @@
           <span class="brand-logo" aria-hidden="true">
             <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="2" y="2" width="28" height="28" rx="9" fill="url(#esakkiLogoGrad)" />
-              <path
-                d="M16 7.5L18.2 13.8L24.5 16L18.2 18.2L16 24.5L13.8 18.2L7.5 16L13.8 13.8L16 7.5Z"
-                fill="#FFFFFF"
-              />
+              <path d="M16 7.5L18.2 13.8L24.5 16L18.2 18.2L16 24.5L13.8 18.2L7.5 16L13.8 13.8L16 7.5Z" fill="#FFFFFF" />
               <defs>
                 <linearGradient id="esakkiLogoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
                   <stop stop-color="#19C37D" />
@@ -46,13 +42,8 @@
           </div>
         </a>
 
-        <button
-          id="close-sidebar-btn"
-          class="icon-btn mobile-only"
-          type="button"
-          aria-label="Close sidebar"
-          title="Close sidebar"
-        >
+        <button id="close-sidebar-btn" class="icon-btn mobile-only" type="button" aria-label="Close sidebar"
+          title="Close sidebar">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <path d="M18 6L6 18M6 6l12 12" />
           </svg>
@@ -90,11 +81,14 @@
 
         <button id="theme-toggle-btn" class="sidebar-footer-btn" type="button" aria-label="Toggle color theme">
           <span class="theme-icon-wrap" aria-hidden="true">
-            <svg id="theme-icon-sun" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <svg id="theme-icon-sun" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round">
               <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
             </svg>
-            <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
           </span>
@@ -120,13 +114,8 @@
     <main class="main-panel">
       <header class="topbar">
         <div class="topbar-left">
-          <button
-            id="open-sidebar-btn"
-            class="icon-btn mobile-only"
-            type="button"
-            aria-label="Open sidebar"
-            title="Open sidebar"
-          >
+          <button id="open-sidebar-btn" class="icon-btn mobile-only" type="button" aria-label="Open sidebar"
+            title="Open sidebar">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <path d="M3 6h18M3 12h18M3 18h18" />
             </svg>
@@ -139,23 +128,14 @@
         </div>
 
         <div class="topbar-right">
-          <button
-            id="header-status-pill"
-            class="status-pill checking"
-            type="button"
-            title="Click to verify OpenAI API connection"
-          >
+          <button id="header-status-pill" class="status-pill checking" type="button"
+            title="Click to verify OpenAI API connection">
             <span class="status-dot checking" id="header-status-dot"></span>
             <span id="header-status-text">Checking...</span>
           </button>
 
-          <button
-            id="mobile-new-chat-btn"
-            class="icon-btn mobile-only"
-            type="button"
-            aria-label="Start new chat"
-            title="New chat"
-          >
+          <button id="mobile-new-chat-btn" class="icon-btn mobile-only" type="button" aria-label="Start new chat"
+            title="New chat">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <path d="M12 5v14M5 12h14" />
             </svg>
@@ -169,10 +149,7 @@
           <div class="welcome-badge">
             <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <rect x="2" y="2" width="28" height="28" rx="9" fill="url(#welcomeLogoGrad)" />
-              <path
-                d="M16 7.5L18.2 13.8L24.5 16L18.2 18.2L16 24.5L13.8 18.2L7.5 16L13.8 13.8L16 7.5Z"
-                fill="#FFFFFF"
-              />
+              <path d="M16 7.5L18.2 13.8L24.5 16L18.2 18.2L16 24.5L13.8 18.2L7.5 16L13.8 13.8L16 7.5Z" fill="#FFFFFF" />
               <defs>
                 <linearGradient id="welcomeLogoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
                   <stop stop-color="#19C37D" />
@@ -189,44 +166,33 @@
           </p>
 
           <div class="starter-grid" role="list">
-            <button
-              class="starter-card"
-              type="button"
-              data-prompt="Explain how REST APIs work in simple terms with a real-world example."
-            >
+            <button class="starter-card" type="button"
+              data-prompt="Explain how REST APIs work in simple terms with a real-world example.">
               <span class="starter-tag">English</span>
               <span class="starter-title">Understand REST APIs</span>
               <span class="starter-desc">Explain how REST APIs work in simple terms with a real-world example.</span>
             </button>
 
-            <button
-              class="starter-card"
-              type="button"
-              data-prompt="Write a clean JavaScript function to debounce a search input and explain how it works."
-            >
+            <button class="starter-card" type="button"
+              data-prompt="Write a clean JavaScript function to debounce a search input and explain how it works.">
               <span class="starter-tag">Coding</span>
               <span class="starter-title">JavaScript Debounce</span>
               <span class="starter-desc">Write a clean JavaScript function to debounce a search input.</span>
             </button>
 
-            <button
-              class="starter-card"
-              type="button"
-              data-prompt="தமிழில் மாணவர்களுக்கான நேர மேலாண்மை (Time Management) குறித்து 5 பயனுள்ள குறிப்புகள் சொல்லுங்கள்."
-            >
+            <button class="starter-card" type="button"
+              data-prompt="தமிழில் மாணவர்களுக்கான நேர மேலாண்மை (Time Management) குறித்து 5 பயனுள்ள குறிப்புகள் சொல்லுங்கள்.">
               <span class="starter-tag">தமிழ்</span>
               <span class="starter-title">நேர மேலாண்மை குறிப்புகள்</span>
               <span class="starter-desc">மாணவர்களுக்கான 5 பயனுள்ள நேர மேலாண்மை குறிப்புகள் தமிழில்.</span>
             </button>
 
-            <button
-              class="starter-card"
-              type="button"
-              data-prompt="Tanglish-la Node.js and Express.js eppadi backend-la work aagudhu nu easy-aa explain pannunga."
-            >
+            <button class="starter-card" type="button"
+              data-prompt="Tanglish-la Node.js and Express.js eppadi backend-la work aagudhu nu easy-aa explain pannunga.">
               <span class="starter-tag">Tanglish</span>
               <span class="starter-title">Node &amp; Express in Tanglish</span>
-              <span class="starter-desc">Tanglish-la Node.js and Express.js eppadi work aagudhu nu explain pannunga.</span>
+              <span class="starter-desc">Tanglish-la Node.js and Express.js eppadi work aagudhu nu explain
+                pannunga.</span>
             </button>
           </div>
         </div>
@@ -235,13 +201,8 @@
         <div id="messages-list" class="messages-list hidden" aria-live="polite"></div>
 
         <!-- Scroll to Bottom Floating Button -->
-        <button
-          id="scroll-bottom-btn"
-          class="scroll-bottom-btn hidden"
-          type="button"
-          aria-label="Scroll to latest message"
-          title="Scroll to bottom"
-        >
+        <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" type="button"
+          aria-label="Scroll to latest message" title="Scroll to bottom">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <path d="M12 5v14M5 12l7 7 7-7" />
           </svg>
@@ -251,26 +212,15 @@
       <!-- Bottom Input Area -->
       <footer class="composer-wrapper">
         <form id="chat-form" class="composer-box" novalidate>
-          <textarea
-            id="message-input"
-            class="message-input"
-            rows="1"
-            maxlength="4000"
-            placeholder="Message ESAKKI AI in English, தமிழ், or Tanglish..."
-            aria-label="Message ESAKKI AI"
-          ></textarea>
+          <textarea id="message-input" class="message-input" rows="1" maxlength="4000"
+            placeholder="Message ESAKKI AI in English, தமிழ், or Tanglish..." aria-label="Message ESAKKI AI"></textarea>
 
           <div class="composer-actions">
             <span id="char-counter" class="char-counter hidden">0 / 4000</span>
-            <button
-              id="send-btn"
-              class="send-btn"
-              type="submit"
-              disabled
-              aria-label="Send message"
-              title="Send message (Enter)"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <button id="send-btn" class="send-btn" type="submit" disabled aria-label="Send message"
+              title="Send message (Enter)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="M22 2L11 13" />
                 <path d="M22 2L15 22L11 13L2 9L22 2Z" />
               </svg>
@@ -278,7 +228,8 @@
           </div>
         </form>
         <p class="composer-hint">
-          Press <kbd>Enter</kbd> to send &bull; <kbd>Shift</kbd>+<kbd>Enter</kbd> for new line &bull; Chats are saved locally in your browser.
+          Press <kbd>Enter</kbd> to send &bull; <kbd>Shift</kbd>+<kbd>Enter</kbd> for new line &bull; Chats are saved
+          locally in your browser.
         </p>
       </footer>
     </main>
@@ -289,4 +240,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
